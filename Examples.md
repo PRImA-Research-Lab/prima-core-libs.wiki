@@ -1,6 +1,6 @@
 # Loading page content from XML and iterating over content
 
-`try {
+try {
 		
 	//Load page
 	Page page = PageXmlInputOutput.readPage("c:\\temp\\text.xml");
@@ -22,4 +22,4 @@
 			
 } catch (Exception e) {
 	e.printStackTrace();
-}`
+}
