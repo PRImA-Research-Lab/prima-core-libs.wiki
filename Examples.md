@@ -13,10 +13,15 @@ try {
 			
 	//Iterate over regions using iterator
 	for (RegionIterator it = new RegionIterator(page.getLayout(), RegionType.TextRegion, null); it.hasNext(); ) {
-		Region region = (Region)it.next();
+		TextRegion region = (TextRegion)it.next();
+
+		//Iterate over nested text lines
+		for (int j=0; j<region.getTextObjectCount(); j++) {
+			TextLine textLine = (TextLine)region.getTextObject(j);
+		}
 	}
 			
-	//Iterate over text lines
+	//Iterate over all text lines using iterator
 	for (LowLevelTextObjectIterator it = new LowLevelTextObjectIterator(page.getLayout(), LowLevelTextType.TextLine, null); it.hasNext(); ) {
 		TextLine textLine = (TextLine)it.next();
 	}			
