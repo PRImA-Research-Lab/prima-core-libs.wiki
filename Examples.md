@@ -30,3 +30,17 @@ try {
 	e.printStackTrace();
 }
 ```
+# Working with text objects
+```java
+TextRegion textRegion = (TextRegion)region;
+
+for (int i=0; i<textRegion.getTextObjectCount(); i++) {
+	TextLine textLine = (TextLine)textRegion.getTextObject(i);
+
+	for (int j=0; j<textLine.getTextObjectCount(); j++) {
+		...
+	}
+}
+textRegion.addTextObject(...);
+textRegion.removeTextObject(...);
+```
