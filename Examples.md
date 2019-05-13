@@ -43,4 +43,6 @@ for (int i=0; i<textRegion.getTextObjectCount(); i++) {
 }
 textRegion.addTextObject(...);
 textRegion.removeTextObject(...);
+
+String text = textRegion.getText();
 ```
